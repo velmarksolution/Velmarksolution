@@ -1,6 +1,4 @@
-import Link from "next/link"
 import React from "react"
-import { FaFacebookF, FaLine, FaTiktok, FaYoutube } from "react-icons/fa"
 
 const Footer = () => {
   return (
@@ -19,13 +17,13 @@ const Footer = () => {
                 {/* social link */}
                 <div className="flex items-center text-white space-x-4 mt-6">
                     <a href="https://www.facebook.com/share/1bxLB3KVrT/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
-                        <div className="w-8 h-8 bg-blue-700 flex items-center justify-center rounded-full">
-                            <FaFacebookF />
+                        <div className="flex items-center justify-center rounded-full">
+                            <img className="w-8 h-8" src="/facebook.png" alt="facebook" />
                         </div>
                     </a>
                     <a href="https://line.me/R/ti/p/@239kdkwv" target="_blank" rel="noopener noreferrer">
-                        <div className="w-8 h-8 bg-green-700 flex items-center justify-center rounded-full">
-                            <FaLine />
+                        <div className="w-8 h-8 flex items-center justify-center rounded-full">
+                            <img className="w-8 h-8" src="/line.png" alt="line" />
                         </div>
                     </a>
                 </div>

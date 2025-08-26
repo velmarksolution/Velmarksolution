@@ -1,6 +1,4 @@
 import React from "react"
-import { FaFacebookF, FaGoogleDrive, FaLine, FaMap, FaMapMarkerAlt, FaTiktok, FaYoutube } from "react-icons/fa"
-import 'aos/dist/aos.css';
 
 const Contact = () => {
   return (
@@ -22,18 +20,18 @@ const Contact = () => {
            {/* social link */}
           <div className="flex items-center text-white space-x-4 mt-6">
             <a href="https://www.facebook.com/share/1bxLB3KVrT/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
-              <div className="w-12 h-12 bg-blue-700 flex items-center justify-center rounded-full">
-                <FaFacebookF className="text-3xl"/>
+              <div className="  flex items-center justify-center rounded-full">
+                <img className="w-12 h-12" src="/facebook.png" alt="facebook" />
               </div>
             </a>
             <a href="https://line.me/R/ti/p/@239kdkwv" target="_blank" rel="noopener noreferrer">
-              <div className="w-12 h-12 bg-green-700 flex items-center justify-center rounded-full">
-                <FaLine className="text-3xl"/>
+              <div className=" flex items-center justify-center rounded-full">
+                <img className="w-12 h-12" src="/line.png" alt="facebook" />
               </div>
             </a>
             <a href="#" target="_blank" rel="noopener noreferrer">
-              <div className="w-12 h-12 bg-rose-700 flex items-center justify-center rounded-full">
-                <FaMapMarkerAlt className="text-3xl"/>
+              <div className=" bg-white flex items-center justify-center rounded-full">
+                <img className="w-12 h-12" src="/mark.png" alt="facebook" />
               </div>
             </a>
           </div>

@@ -2,7 +2,6 @@
 import Features from "./Features";
 import Hero from "./Hero"
 import Structure from "./Structure";
-import 'aos/dist/aos.css';
 
 const Home = () => {
   
