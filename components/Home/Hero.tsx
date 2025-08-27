@@ -30,24 +30,33 @@ const Hero = () => {
 
           {/* Image Section - Desktop */}
           <div className="relative flex-1 h-[600px] overflow-hidden">
-            <Image
-              src="/IMG_0873.jpeg"
-              alt="top"
-              width={600} height={24}
-              className="absolute top-[10%] right-[-60px] w-[300px] h-[300px] rounded-full border-8 border-gray-700 object-cover shadow-lg"
-            />
-            <Image
-              src="/IMG_0690.jpg"
-              alt="bottom"
-              width={600} height={24}
-              className="absolute top-[40%] right-[20px] w-[350px] h-[350px] rounded-full border-8 border-gray-700 object-cover shadow-lg"
-            />
-            <Image
-              src="/IMG_0875.jpeg"
-              alt="overlay"
-              width={600} height={24}
-              className="absolute top-[28%] right-[260px] w-[180px] h-[180px] rounded-full border-8 border-gray-700 object-cover shadow-lg"
-            />
+            <div className="absolute top-[10%] right-[-60px] w-[300px] h-[300px]">
+              <Image
+                src="/IMG_0873.jpeg"
+                alt="top"
+                width={300}
+                height={300}
+                className="rounded-full border-8 border-gray-700 object-cover shadow-lg w-full h-full"
+              />
+            </div>
+            <div className="absolute top-[40%] right-[20px] w-[350px] h-[350px]">
+              <Image
+                src="/IMG_0690.jpg"
+                alt="bottom"
+                width={350}
+                height={350}
+                className="rounded-full border-8 border-gray-700 object-cover shadow-lg w-full h-full"
+              />
+            </div>
+            <div className="absolute top-[28%] right-[260px] w-[180px] h-[180px]">
+              <Image
+                src="/IMG_0875.jpeg"
+                alt="overlay"
+                width={180}
+                height={180}
+                className="rounded-full border-8 border-gray-700 object-cover shadow-lg w-full h-full"
+              />
+            </div>
           </div>
         </div>
 
@@ -74,30 +83,40 @@ const Hero = () => {
           </div>
 
           {/* Image Section - Mobile */}
-          <div className="relative h-[400px] md:h-[500px] overflow-hidden">
+          <div className="relative h-[400px] md:h-[500px] overflow-hidden mx-4">
             {/* Main center image */}
-            <Image
-              src="/IMG_0690.jpg"
-              alt="main"
-              fill
-              className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[200px] h-[200px] md:w-[300px] md:h-[300px] rounded-full border-6 md:border-8 border-gray-700 object-cover shadow-lg z-10"
-            />
+            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[200px] h-[200px] md:w-[280px] md:h-[280px] z-10">
+              <Image
+                src="/IMG_0690.jpg"
+                alt="main"
+                width={280}
+                height={280}
+                className="rounded-full border-6 md:border-8 border-gray-700 object-cover shadow-lg w-full h-full"
+                priority
+              />
+            </div>
             
             {/* Top right image */}
-            <Image
-              src="/IMG_0873.jpeg"
-              alt="top"
-              fill
-              className="absolute top-[5%] right-[-30px] md:right-[-20px] w-[140px] h-[140px] md:w-[180px] md:h-[180px] rounded-full border-4 md:border-6 border-gray-700 object-cover shadow-lg opacity-90"
-            />
+            <div className="absolute top-[5%] right-[-20px] md:right-[-10px] w-[120px] h-[120px] md:w-[160px] md:h-[160px]">
+              <Image
+                src="/IMG_0873.jpeg"
+                alt="top"
+                width={160}
+                height={160}
+                className="rounded-full border-4 md:border-6 border-gray-700 object-cover shadow-lg opacity-90 w-full h-full"
+              />
+            </div>
             
             {/* Bottom left image */}
-            <Image
-              src="/IMG_0875.jpeg"
-              alt="bottom"
-              fill
-              className="absolute bottom-[5%] left-[-30px] md:left-[-20px] w-[140px] h-[140px] md:w-[180px] md:h-[180px] rounded-full border-4 md:border-6 border-gray-700 object-cover shadow-lg opacity-90"
-            />
+            <div className="absolute bottom-[5%] left-[-20px] md:left-[-10px] w-[120px] h-[120px] md:w-[160px] md:h-[160px]">
+              <Image
+                src="/IMG_0875.jpeg"
+                alt="bottom"
+                width={160}
+                height={160}
+                className="rounded-full border-4 md:border-6 border-gray-700 object-cover shadow-lg opacity-90 w-full h-full"
+              />
+            </div>
           </div>
         </div>
       </div>
