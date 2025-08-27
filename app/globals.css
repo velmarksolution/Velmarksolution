@@ -19,3 +19,9 @@
     clip-path: polygon(20% 0%, 100% 0, 100% 100%, 0% 100%);   
   }
 }
+
+@layer review {
+  .bg_review{
+    clip-path: polygon(74% 35%, 100% 66%, 100% 100%, 0 100%, 0 65%);
+  }
+}

@@ -65,7 +65,7 @@ const About = () => {
           {/* RFID */}
           <div className="flex flex-col items-center text-center bg-gray-900 bg-opacity-30 p-4 sm:p-6 rounded-lg">
             <img 
-              src="/EasyPass.png" 
+              src="/EP.png" 
               alt="RFID" 
               className="w-16 sm:w-20 h-auto mb-3 sm:mb-4 object-contain" 
             />

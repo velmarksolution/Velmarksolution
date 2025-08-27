@@ -6,7 +6,7 @@ import S_series from "./Sseries"
 const Product = () => {
 
   return (
-    <div>
+    <div className="pt-16">
       <S_series />
       <G_serries />
       <C_series />

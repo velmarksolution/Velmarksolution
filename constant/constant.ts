@@ -19,7 +19,7 @@ export const navLinks = [
     },
     {
         id:4,
-        url: "/Review",
-        label: "Review"
+        url: "/Service-Feedback",
+        label: "Service Feedback"
     },
 ]
