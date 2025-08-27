@@ -1,3 +1,6 @@
+import React from "react";
+import Image from "next/image";
+
 const Data = () => {
   return (
     <div className="relative w-full min-h-screen flex justify-center items-center bg-black">
@@ -17,14 +20,14 @@ const Data = () => {
 
         {/* box Grid icon */}
         <div className="w-full md:w-1/2 grid grid-cols-2 sm:grid-cols-3 gap-6 justify-items-center">
-          <img src={"/IMG_0845.PNG"} alt="car" className="w-18 sm:w-24 h-auto object-contain"/>
-          <img src={"/IMG_0844.PNG"} alt="car" className="w-18 sm:w-24 h-auto object-contain"/>
-          <img src={"/IWFA.jpg"} alt="car" className="w-18 sm:w-24 h-auto object-contain"/>
-          <img src={"/IMG_7535.JPG"} alt="car" className="w-18 sm:w-24 h-auto object-contain"/>
-          <img src={"/EP.png"} alt="car" className="w-18 sm:w-20 h-auto object-contain"/>
-          <img src={"/IMG_0883.PNG"} alt="car" className="w-18 sm:w-24 h-auto object-contain"/>
-          <img src={"/IMG_0884.PNG"} alt="car" className="w-18 sm:w-24 h-auto object-contain"/>
-          <img src={"/IMG_1730.PNG"} alt="car" className="w-18 sm:w-24 h-auto object-contain"/>
+          <Image src={"/IMG_0845.PNG"} alt="car" className="w-18 sm:w-24 h-auto object-contain" width={180} height={24}/>
+          <Image src={"/IMG_0844.PNG"} alt="car" className="w-18 sm:w-24 h-auto object-contain" width={180} height={24}/>
+          <Image src={"/IWFA.jpg"} alt="car" className="w-18 sm:w-24 h-auto object-contain" width={180} height={24}/>
+          <Image src={"/IMG_7535.JPG"} alt="car" className="w-18 sm:w-24 h-auto object-contain" width={180} height={24}/>
+          <Image src={"/EP.png"} alt="car" className="w-18 sm:w-20 h-auto object-contain" width={180} height={24}/>
+          <Image src={"/IMG_0883.PNG"} alt="car" className="w-18 sm:w-24 h-auto object-contain" width={180} height={24}/>
+          <Image src={"/IMG_0884.PNG"} alt="car" className="w-18 sm:w-24 h-auto object-contain" width={180} height={24}/>
+          <Image src={"/IMG_1730.PNG"} alt="car" className="w-18 sm:w-24 h-auto object-contain" width={180} height={24}/>
         </div>
       </div>
     </div>

@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 const Features = () => {
   return (
@@ -39,9 +40,10 @@ const Features = () => {
 
         {/* ขวา: รูปภาพ - แสดงในทุกขนาดหน้าจอ */}
         <div className="w-full lg:w-[900px] h-[300px] sm:h-[400px] lg:h-[500px] overflow-hidden rounded-lg shadow-lg">
-          <img
+          <Image
             src="/IMG_0874.jpeg"
             alt="car"
+            width={900} height={300}
             className="w-full h-full object-cover"
           />
         </div>

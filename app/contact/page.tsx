@@ -1,11 +1,12 @@
 import React from "react"
+import Image from "next/image";
 
 const Contact = () => {
   return (
     <div className="relative w-full h-screen flex justify-center flex-col bg-black bg1_clip">
       <div className="w-[90%] md:w-[80%] mx-auto flex flex-col md:flex-row items-center gap-10">
         <div>
-          <img src="/map.jpg" alt="map" className="w-full max-w-[800px] h-auto rounded-md shadow-md"/>
+          <Image src="/map.jpg" alt="map" width={800} height={500}  className="w-full max-w-[800px] h-auto rounded-md shadow-md"/>
         </div>
         <div>
         <h1 className="text-white font-bold text-3xl">VELMARK SOLUTION LIMITED PARTNERSHIP</h1>
@@ -21,17 +22,17 @@ const Contact = () => {
           <div className="flex items-center text-white space-x-4 mt-6">
             <a href="https://www.facebook.com/share/1bxLB3KVrT/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
               <div className="  flex items-center justify-center rounded-full">
-                <img className="w-12 h-12" src="/facebook.png" alt="facebook" />
+                <Image className="w-12 h-12" width={60} height={24}  src="/facebook.png" alt="facebook" />
               </div>
             </a>
             <a href="https://line.me/R/ti/p/@239kdkwv" target="_blank" rel="noopener noreferrer">
               <div className=" flex items-center justify-center rounded-full">
-                <img className="w-12 h-12" src="/line.png" alt="facebook" />
+                <Image className="w-12 h-12" width={60} height={24}  src="/line.png" alt="facebook" />
               </div>
             </a>
             <a href="#" target="_blank" rel="noopener noreferrer">
               <div className=" bg-white flex items-center justify-center rounded-full">
-                <img className="w-12 h-12" src="/mark.png" alt="facebook" />
+                <Image className="w-12 h-12" width={60} height={24}  src="/mark.png" alt="facebook" />
               </div>
             </a>
           </div>

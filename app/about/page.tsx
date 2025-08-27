@@ -1,4 +1,5 @@
 import React from "react"
+import Image from "next/image"
 
 const About = () => {
   return (
@@ -25,9 +26,10 @@ const About = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 max-w-6xl mx-auto">
           {/* SGS */}
           <div className="flex flex-col items-center text-center bg-gray-900 bg-opacity-30 p-4 sm:p-6 rounded-lg">
-            <img 
+            <Image 
               src="/IMG_0845.PNG" 
               alt="SGS" 
+              width={60} height={24}
               className="w-16 sm:w-20 h-auto mb-3 sm:mb-4 object-contain" 
             />
             <p className="font-bold text-base sm:text-lg mb-2">SGS Certified</p>
@@ -38,9 +40,10 @@ const About = () => {
 
           {/* ISO */}
           <div className="flex flex-col items-center text-center bg-gray-900 bg-opacity-30 p-4 sm:p-6 rounded-lg">
-            <img 
+            <Image 
               src="/IMG_0844.PNG" 
               alt="ISO" 
+              width={60} height={24}
               className="w-16 sm:w-20 h-auto mb-3 sm:mb-4 object-contain" 
             />
             <p className="font-bold text-base sm:text-lg mb-2">ISO 9001:2008 Certified</p>
@@ -51,9 +54,10 @@ const About = () => {
 
           {/* IWFA */}
           <div className="flex flex-col items-center text-center bg-gray-900 bg-opacity-30 p-4 sm:p-6 rounded-lg">
-            <img 
+            <Image 
               src="/IWFA.jpg" 
               alt="IWFA" 
+              width={60} height={24}
               className="w-16 sm:w-20 h-auto mb-3 sm:mb-4 object-contain" 
             />
             <p className="font-bold text-base sm:text-lg mb-2">IWFA Member</p>
@@ -64,9 +68,10 @@ const About = () => {
 
           {/* RFID */}
           <div className="flex flex-col items-center text-center bg-gray-900 bg-opacity-30 p-4 sm:p-6 rounded-lg">
-            <img 
+            <Image 
               src="/EP.png" 
               alt="RFID" 
+              width={60} height={24}
               className="w-16 sm:w-20 h-auto mb-3 sm:mb-4 object-contain" 
             />
             <p className="font-bold text-base sm:text-lg mb-2">RFID</p>

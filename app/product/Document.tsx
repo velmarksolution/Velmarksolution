@@ -1,13 +1,14 @@
 'use client'
 import React, { useState, useEffect } from "react";
+import Image from "next/image";
 
 const Doc = () => {
   const [currentImage, setCurrentImage] = useState(0);
   
   const certificates = [
-    { src: "IMG_1376.jpg", alt: "VM-S Series Certificate" },
-    { src: "IMG_1377.jpg", alt: "VM-G Series Certificate" },
-    { src: "IMG_1378.jpg", alt: "VM-C Series Certificate" }
+    { src: "/IMG_1376.jpg", alt: "VM-S Series Certificate" },
+    { src: "/IMG_1377.jpg", alt: "VM-G Series Certificate" },
+    { src: "/IMG_1378.jpg", alt: "VM-C Series Certificate" }
   ];
 
   // Auto slideshow effect
@@ -59,13 +60,14 @@ const Doc = () => {
 
         {/* Certificate Images with Slideshow */}
         <div className="hidden md:block absolute left-[60%] -translate-x-1/2 top-1/2 -translate-y-1/2 z-10">
-          <div className="relative overflow-hidden rounded-lg shadow-2xl">
+          <div className="relative w-[1000px] lg:w-[1200px] xl:w-[1400px] h-[800px] overflow-hidden rounded-lg shadow-2xl">
             {certificates.map((cert, index) => (
-              <img
+              <Image
                 key={index}
                 src={cert.src}
                 alt={cert.alt}
-                className={`w-[500px] lg:w-[600px] xl:w-[700px] object-contain transition-all duration-1000 ${
+                fill
+                className={`object-contain transition-all duration-1000 ${
                   currentImage === index 
                     ? 'opacity-100 translate-x-0' 
                     : 'opacity-0 translate-x-full absolute top-0 left-0'
@@ -98,9 +100,11 @@ const Doc = () => {
       {/* Mobile Image Display */}
       <div className="md:hidden mt-8 px-4">
         <div className="relative">
-          <img
+          <Image
             src={certificates[currentImage].src}
             alt={certificates[currentImage].alt}
+            height={800}
+            width={600}
             className="w-full h-auto rounded-lg shadow-lg"
           />
           

@@ -1,11 +1,14 @@
+import Image from "next/image";
+
 const Bg  = () => {
   return (
     <div className="relative w-full min-h-screen flex bg-black overflow-hidden">
       {/* Background Image Container */}
       <div className="absolute inset-0 w-full h-full">
-        <img 
+        <Image
           src="/IMG_1709.jpg"
           alt="S-Class Mercedes"
+          fill
           className="w-full h-full object-cover opacity-30 
                      sm:object-center md:object-center lg:object-center
                      object-center"

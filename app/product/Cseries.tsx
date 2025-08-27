@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 const C_series = () => {
   const specs = [
@@ -52,9 +53,11 @@ const C_series = () => {
     <div className="relative w-full min-h-screen flex items-center justify-center bg-black overflow-hidden">
       {/* Car Image */}
       <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 z-10">
-        <img 
-          src="IMG_0875.jpeg" 
+        <Image 
+          src="/IMG_0875.jpeg" 
           alt="S-Class Mercedes" 
+          width={900}
+          height={300}
           className="w-[600px] lg:w-[800px] xl:w-[900px] object-contain opacity-80" 
         />
       </div>

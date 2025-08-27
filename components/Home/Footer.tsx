@@ -1,4 +1,5 @@
 import React from "react"
+import Image from "next/image"
 
 const Footer = () => {
   return (
@@ -18,12 +19,12 @@ const Footer = () => {
                 <div className="flex items-center text-white space-x-4 mt-6">
                     <a href="https://www.facebook.com/share/1bxLB3KVrT/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
                         <div className="flex items-center justify-center rounded-full">
-                            <img className="w-8 h-8" src="/facebook.png" alt="facebook" />
+                            <img className="w-8 h-8" src="/facebook.png" alt="facebook" width={8} height={8} />
                         </div>
                     </a>
                     <a href="https://line.me/R/ti/p/@239kdkwv" target="_blank" rel="noopener noreferrer">
                         <div className="w-8 h-8 flex items-center justify-center rounded-full">
-                            <img className="w-8 h-8" src="/line.png" alt="line" />
+                            <Image className="w-8 h-8" src="/line.png" alt="line" width={8} height={8} />
                         </div>
                     </a>
                 </div>

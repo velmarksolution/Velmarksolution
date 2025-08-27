@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 const Structure = () => {
   return (
@@ -43,9 +44,10 @@ const Structure = () => {
           {/* รูป Layer Film */}
           <div className="w-full lg:flex-1 flex justify-center lg:justify-end">
             <div className="w-full max-w-[280px] md:max-w-[320px] lg:max-w-[350px] aspect-auto">
-              <img
+              <Image
                 src="/IMG_0721.PNG"
                 alt="Layer Film Structure"
+                width={280} height={320}
                 className="w-full h-auto object-contain rounded-lg shadow-lg"
               />
             </div>
@@ -82,9 +84,10 @@ const Structure = () => {
           {/* รูป Internal Structure */}
           <div className="w-full lg:flex-1 flex justify-center lg:justify-start">
             <div className="w-full max-w-[280px] md:max-w-[320px] lg:max-w-[350px] aspect-auto">
-              <img
+              <Image
                 src="/St.png"
                 alt="Internal Structure"
+                width={280} height={320}
                 className="w-full h-auto object-contain rounded-lg shadow-lg"
               />
             </div>
