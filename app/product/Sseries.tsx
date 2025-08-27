@@ -53,13 +53,15 @@ const S_series = () => {
     <div className="relative w-full min-h-screen flex items-center justify-center bg-black overflow-hidden">
       {/* Car Image */}
       <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 z-10">
-        <Image
-          src="/IMG_0876.jpeg" 
-          alt="S-Class Mercedes"
-          width={900}
-          height={300} 
-          className="w-[600px] lg:w-[800px] xl:w-[900px] object-contain opacity-80" 
-        />
+        <div className="relative w-[600px] lg:w-[800px] xl:w-[900px] h-[400px]">
+          <Image
+            src="/IMG_0876.jpeg"
+            alt="S-Class Mercedes"
+            fill
+            className="object-contain opacity-80"
+            priority
+          />
+        </div>
       </div>
 
       <div className="w-full max-w-7xl mx-auto px-4 lg:px-8 z-20">

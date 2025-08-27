@@ -105,6 +105,7 @@ const Doc = () => {
             alt={certificates[currentImage].alt}
             height={800}
             width={600}
+            priority
             className="w-full h-auto rounded-lg shadow-lg"
           />
           
