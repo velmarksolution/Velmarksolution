@@ -46,7 +46,7 @@ const Structure = () => {
           {/* รูป  Structure */}
           <div className="flex-1 flex justify-center md:justify-start">
             <img
-              src="/structure.png"
+              src="/St.png"
               alt="Internal Structure"
               className="w-[300px] md:w-[350px] rounded-xl hidden lg:block"
             />
