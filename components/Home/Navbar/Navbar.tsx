@@ -29,7 +29,7 @@ const Navbar = ({openNav}:Props) => {
   return (
     <div className={`transition-all ${
         navBg ? " bg-black shadow-md":'fixed' 
-        } duration-200 h-[12vh] z-[100] fixed w-full bg-black `}>
+        } duration-200 h-[14vh] z-[100] fixed w-full bg-black pt-4`}>
         <div className="flex justify-between items-center h-full sm:w-[80%] w-[90%] mx-auto">
             {/* Logo*/}
             <div><Link href="/"><Image src="/IMG_0855.PNG" alt="Velmark Logo" width={100} height={50} priority /> </Link></div>

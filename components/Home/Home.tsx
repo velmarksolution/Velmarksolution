@@ -2,6 +2,7 @@
 import Features from "./Features";
 import Hero from "./Hero"
 import Structure from "./Structure";
+import Text from "./Text";
 
 const Home = () => {
   
@@ -10,6 +11,7 @@ const Home = () => {
       <Hero />
       <Features />
       <Structure />
+      <Text />
     </div>
   );
 };
