@@ -63,7 +63,7 @@ const Hero = () => {
         {/* Mobile & Tablet Layout */}
         <div className="lg:hidden">
           {/* Text Section - Mobile */}
-          <div className="text-center mb-8">
+          <div className="text-center mb-8 pt-30">
             <h1 className="text-3xl md:text-4xl text-white font-bold leading-[2.5rem] md:leading-[3.5rem] mb-4">
               VELMARK<br />
             </h1>

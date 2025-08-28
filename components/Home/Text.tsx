@@ -8,7 +8,7 @@ const Data = () => {
         
         {/* box Text */}
         <div className="w-full md:w-1/2 text-center md:text-left">
-          <p className="text-gray-300 text-lg md:text-xl">• กรองแสง ปกป้องอความร้อน</p>
+          <p className="text-gray-300 text-lg md:text-xl">• กรองแสง ปกป้องความร้อน</p>
           <p className="text-gray-300 text-lg md:text-xl">• ลดแสงจ้า ถนอมสายตา</p>
           <p className="text-gray-300 text-lg md:text-xl">• ป้องกันรังสี UV ให้ความเป็นส่วนตัว</p>
           <p className="text-gray-300 text-lg md:text-xl">• สัญญาณ wifi ไม่ถูกลดทอน</p>
